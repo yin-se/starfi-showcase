@@ -7,7 +7,7 @@ Turn real-world signals into validated startup opportunities.
 
 ## 🚀 Demo
 - Live: https://www.starfi.ai/
-- Demo Video: (放一个 Loom / YouTube)
+- Demo Video: 
 
 ---
 
@@ -28,8 +28,6 @@ Starfi transforms unstructured signals (discussions, trends, problems) into stru
 - Decision layer (scoring, momentum, ranking)  
 - API layer (Django)  
 - Frontend (Next.js)  
-
-(放一张 architecture 图)
 
 ---
 
@@ -52,7 +50,7 @@ Starfi transforms unstructured signals (discussions, trends, problems) into stru
 
 ## 📸 Screenshots
 
-(放 3–5 张 UI 图)
+
 
 ---
 
